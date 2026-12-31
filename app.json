@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "CW Canteen Hub",
+    "slug": "CanteenManagementApp",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.careerwill.canteen",
+      "adaptiveIcon": {
+        "backgroundColor": "#0b0d10",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow CW Canteen Hub to take photos of wasted/damaged food items."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow CW Canteen Hub to scan student coupons."
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}

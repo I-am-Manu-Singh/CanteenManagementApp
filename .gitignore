@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+
+# iOS
+ios/build/
+ios/Pods/
+
+# Metro
+.metro-health-check*
+
+# Env & Secrets
+.env
+.env*.local
+
+# macOS / IDE
+.DS_Store
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
