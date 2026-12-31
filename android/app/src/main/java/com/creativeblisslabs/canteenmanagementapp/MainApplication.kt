@@ -1,4 +1,4 @@
-package com.careerwill.canteen
+package com.creativeblisslabs.canteenmanagementapp
 
 import android.app.Application
 import android.content.res.Configuration

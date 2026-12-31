@@ -87,9 +87,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace 'com.careerwill.canteen'
+    namespace 'com.creativeblisslabs.canteenmanagementapp'
     defaultConfig {
-        applicationId 'com.careerwill.canteen'
+        applicationId 'com.creativeblisslabs.canteenmanagementapp'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

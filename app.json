@@ -10,7 +10,7 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.careerwill.canteen",
+      "package": "com.creativeblisslabs.canteenmanagementapp",
       "adaptiveIcon": {
         "backgroundColor": "#0b0d10",
         "foregroundImage": "./assets/android-icon-foreground.png"
